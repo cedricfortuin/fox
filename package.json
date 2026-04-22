@@ -1,0 +1,30 @@
+{
+  "name": "fox",
+  "version": "1.0.0",
+  "description": "The ultimate DnD helper - ambience maker, map shower, etc.",
+  "keywords": [
+    "dnd"
+  ],
+  "homepage": "https://github.com/cedricfortuin/fox#readme",
+  "bugs": {
+    "url": "https://github.com/cedricfortuin/fox/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cedricfortuin/fox.git"
+  },
+  "license": "MIT",
+  "author": "Cedric Fortuin",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^40.2.1"
+  },
+  "dependencies": {
+    "howler": "^2.2.4"
+  }
+}

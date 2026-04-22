@@ -1,0 +1,1222 @@
+{
+    "sounds": {
+        "Attacks": {
+            "pages": {
+                "page_1": {
+                    "Bow Attack 1": {
+                        "path": "Bow Attack 1",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Bow Attack 2": {
+                        "path": "Bow Attack 2",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Bow Blocked 1": {
+                        "path": "Bow Blocked 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Bow Blocked 2": {
+                        "path": "Bow Blocked 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Bow Blocked 3": {
+                        "path": "Bow Blocked 3",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Bow Impact Hit 1": {
+                        "path": "Bow Impact Hit 1",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Bow Impact Hit 2": {
+                        "path": "Bow Impact Hit 2",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Bow Impact Hit 3": {
+                        "path": "Bow Impact Hit 3",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Bow Put Away 1": {
+                        "path": "Bow Put Away 1",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Bow Take Out 1": {
+                        "path": "Bow Take Out 1",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Sword Attack 1": {
+                        "path": "Sword Attack 1",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Sword Attack 2": {
+                        "path": "Sword Attack 2",
+                        "loop": false,
+                        "key": "S"
+                    },
+                    "Sword Attack 3": {
+                        "path": "Sword Attack 3",
+                        "loop": false,
+                        "key": "D"
+                    },
+                    "Sword Blocked 1": {
+                        "path": "Sword Blocked 1",
+                        "loop": false,
+                        "key": "F"
+                    },
+                    "Sword Blocked 2": {
+                        "path": "Sword Blocked 2",
+                        "loop": false,
+                        "key": "G"
+                    },
+                    "Sword Blocked 3": {
+                        "path": "Sword Blocked 3",
+                        "loop": false,
+                        "key": "H"
+                    },
+                    "Sword Impact Hit 1": {
+                        "path": "Sword Impact Hit 1",
+                        "loop": false,
+                        "key": "J"
+                    },
+                    "Sword Impact Hit 2": {
+                        "path": "Sword Impact Hit 2",
+                        "loop": false,
+                        "key": "K"
+                    },
+                    "Sword Impact Hit 3": {
+                        "path": "Sword Impact Hit 3",
+                        "loop": false,
+                        "key": "L"
+                    },
+                    "Sword Parry 1": {
+                        "path": "Sword Parry 1",
+                        "loop": false,
+                        "key": "Z"
+                    },
+                    "Sword Parry 2": {
+                        "path": "Sword Parry 2",
+                        "loop": false,
+                        "key": "X"
+                    },
+                    "Sword Parry 3": {
+                        "path": "Sword Parry 3",
+                        "loop": false,
+                        "key": "C"
+                    },
+                    "Sword Sheath 1": {
+                        "path": "Sword Sheath 1",
+                        "loop": false,
+                        "key": "V"
+                    },
+                    "Sword Sheath 2": {
+                        "path": "Sword Sheath 2",
+                        "loop": false,
+                        "key": "B"
+                    },
+                    "Sword Unsheath 1": {
+                        "path": "Sword Unsheath 1",
+                        "loop": false,
+                        "key": "N"
+                    },
+                    "Sword Unsheath 2": {
+                        "path": "Sword Unsheath 2",
+                        "loop": false,
+                        "key": "M"
+                    }
+                }
+            }
+        },
+        "Doors": {
+            "pages": {
+                "page_1": {
+                    "Chest Close 1": {
+                        "path": "Chest Close 1",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Chest Close 2": {
+                        "path": "Chest Close 2",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Chest Open 1": {
+                        "path": "Chest Open 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Chest Open 2": {
+                        "path": "Chest Open 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Door Close 1": {
+                        "path": "Door Close 1",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Door Close 2": {
+                        "path": "Door Close 2",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Door Open 1": {
+                        "path": "Door Open 1",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Door Open 2": {
+                        "path": "Door Open 2",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Gate Close": {
+                        "path": "Gate Close",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Gate Open": {
+                        "path": "Gate Open",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Lock Unlock": {
+                        "path": "Lock Unlock",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Portcullis Gate": {
+                        "path": "Portcullis Gate",
+                        "loop": false,
+                        "key": "S"
+                    }
+                }
+            }
+        },
+        "Footsteps": {
+            "pages": {
+                "page_1": {
+                    "Dirt Chain Jump": {
+                        "path": "Dirt Chain Jump",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Dirt Chain Land": {
+                        "path": "Dirt Chain Land",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Dirt Chain Run 1": {
+                        "path": "Dirt Chain Run 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Dirt Chain Run 2": {
+                        "path": "Dirt Chain Run 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Dirt Chain Run 3": {
+                        "path": "Dirt Chain Run 3",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Dirt Chain Run 4": {
+                        "path": "Dirt Chain Run 4",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Dirt Chain Run 5": {
+                        "path": "Dirt Chain Run 5",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Dirt Chain Walk 1": {
+                        "path": "Dirt Chain Walk 1",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Dirt Chain Walk 2": {
+                        "path": "Dirt Chain Walk 2",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Dirt Chain Walk 3": {
+                        "path": "Dirt Chain Walk 3",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Dirt Chain Walk 4": {
+                        "path": "Dirt Chain Walk 4",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Dirt Chain Walk 5": {
+                        "path": "Dirt Chain Walk 5",
+                        "loop": false,
+                        "key": "S"
+                    },
+                    "Dirt Jump": {
+                        "path": "Dirt Jump",
+                        "loop": false,
+                        "key": "D"
+                    },
+                    "Dirt Land": {
+                        "path": "Dirt Land",
+                        "loop": false,
+                        "key": "F"
+                    },
+                    "Dirt Run 1": {
+                        "path": "Dirt Run 1",
+                        "loop": false,
+                        "key": "G"
+                    },
+                    "Dirt Run 2": {
+                        "path": "Dirt Run 2",
+                        "loop": false,
+                        "key": "H"
+                    },
+                    "Dirt Run 3": {
+                        "path": "Dirt Run 3",
+                        "loop": false,
+                        "key": "J"
+                    },
+                    "Dirt Run 4": {
+                        "path": "Dirt Run 4",
+                        "loop": false,
+                        "key": "K"
+                    },
+                    "Dirt Run 5": {
+                        "path": "Dirt Run 5",
+                        "loop": false,
+                        "key": "L"
+                    },
+                    "Dirt Walk 1": {
+                        "path": "Dirt Walk 1",
+                        "loop": false,
+                        "key": "Z"
+                    },
+                    "Dirt Walk 2": {
+                        "path": "Dirt Walk 2",
+                        "loop": false,
+                        "key": "X"
+                    },
+                    "Dirt Walk 3": {
+                        "path": "Dirt Walk 3",
+                        "loop": false,
+                        "key": "C"
+                    },
+                    "Dirt Walk 4": {
+                        "path": "Dirt Walk 4",
+                        "loop": false,
+                        "key": "V"
+                    },
+                    "Dirt Walk 5": {
+                        "path": "Dirt Walk 5",
+                        "loop": false,
+                        "key": "B"
+                    },
+                    "Stone Chain Jump": {
+                        "path": "Stone Chain Jump",
+                        "loop": false,
+                        "key": "N"
+                    },
+                    "Stone Chain Land": {
+                        "path": "Stone Chain Land",
+                        "loop": false,
+                        "key": "M"
+                    },
+                    "Stone Chain Run 1": {
+                        "path": "Stone Chain Run 1",
+                        "loop": false,
+                        "key": "1"
+                    },
+                    "Stone Chain Run 2": {
+                        "path": "Stone Chain Run 2",
+                        "loop": false,
+                        "key": "2"
+                    },
+                    "Stone Chain Run 3": {
+                        "path": "Stone Chain Run 3",
+                        "loop": false,
+                        "key": "3"
+                    },
+                    "Stone Chain Run 4": {
+                        "path": "Stone Chain Run 4",
+                        "loop": false,
+                        "key": "4"
+                    },
+                    "Stone Chain Run 5": {
+                        "path": "Stone Chain Run 5",
+                        "loop": false,
+                        "key": "5"
+                    },
+                    "Stone Chain Walk 1": {
+                        "path": "Stone Chain Walk 1",
+                        "loop": false,
+                        "key": "6"
+                    },
+                    "Stone Chain Walk 2": {
+                        "path": "Stone Chain Walk 2",
+                        "loop": false,
+                        "key": "7"
+                    },
+                    "Stone Chain Walk 3": {
+                        "path": "Stone Chain Walk 3",
+                        "loop": false,
+                        "key": "8"
+                    },
+                    "Stone Chain Walk 4": {
+                        "path": "Stone Chain Walk 4",
+                        "loop": false,
+                        "key": "9"
+                    },
+                    "Stone Chain Walk 5": {
+                        "path": "Stone Chain Walk 5",
+                        "loop": false,
+                        "key": "0"
+                    }
+                },
+                "page_2": {
+                    "Stone Jump": {
+                        "path": "Stone Jump",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Stone Land": {
+                        "path": "Stone Land",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Stone Run 1": {
+                        "path": "Stone Run 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Stone Run 2": {
+                        "path": "Stone Run 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Stone Run 3": {
+                        "path": "Stone Run 3",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Stone Run 4": {
+                        "path": "Stone Run 4",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Stone Run 5": {
+                        "path": "Stone Run 5",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Stone Walk 1": {
+                        "path": "Stone Walk 1",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Stone Walk 2": {
+                        "path": "Stone Walk 2",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Stone Walk 3": {
+                        "path": "Stone Walk 3",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Stone Walk 4": {
+                        "path": "Stone Walk 4",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Stone Walk 5": {
+                        "path": "Stone Walk 5",
+                        "loop": false,
+                        "key": "S"
+                    },
+                    "Water Chain Jump": {
+                        "path": "Water Chain Jump",
+                        "loop": false,
+                        "key": "D"
+                    },
+                    "Water Chain Land": {
+                        "path": "Water Chain Land",
+                        "loop": false,
+                        "key": "F"
+                    },
+                    "Water Chain Run 1": {
+                        "path": "Water Chain Run 1",
+                        "loop": false,
+                        "key": "G"
+                    },
+                    "Water Chain Run 2": {
+                        "path": "Water Chain Run 2",
+                        "loop": false,
+                        "key": "H"
+                    },
+                    "Water Chain Run 3": {
+                        "path": "Water Chain Run 3",
+                        "loop": false,
+                        "key": "J"
+                    },
+                    "Water Chain Run 4": {
+                        "path": "Water Chain Run 4",
+                        "loop": false,
+                        "key": "K"
+                    },
+                    "Water Chain Run 5": {
+                        "path": "Water Chain Run 5",
+                        "loop": false,
+                        "key": "L"
+                    },
+                    "Water Chain Walk 1": {
+                        "path": "Water Chain Walk 1",
+                        "loop": false,
+                        "key": "Z"
+                    },
+                    "Water Chain Walk 2": {
+                        "path": "Water Chain Walk 2",
+                        "loop": false,
+                        "key": "X"
+                    },
+                    "Water Chain Walk 3": {
+                        "path": "Water Chain Walk 3",
+                        "loop": false,
+                        "key": "C"
+                    },
+                    "Water Chain Walk 4": {
+                        "path": "Water Chain Walk 4",
+                        "loop": false,
+                        "key": "V"
+                    },
+                    "Water Chain Walk 5": {
+                        "path": "Water Chain Walk 5",
+                        "loop": false,
+                        "key": "B"
+                    },
+                    "Water Jump": {
+                        "path": "Water Jump",
+                        "loop": false,
+                        "key": "N"
+                    },
+                    "Water Land": {
+                        "path": "Water Land",
+                        "loop": false,
+                        "key": "M"
+                    },
+                    "Water Run 1": {
+                        "path": "Water Run 1",
+                        "loop": false,
+                        "key": "1"
+                    },
+                    "Water Run 2": {
+                        "path": "Water Run 2",
+                        "loop": false,
+                        "key": "2"
+                    },
+                    "Water Run 3": {
+                        "path": "Water Run 3",
+                        "loop": false,
+                        "key": "3"
+                    },
+                    "Water Run 4": {
+                        "path": "Water Run 4",
+                        "loop": false,
+                        "key": "4"
+                    },
+                    "Water Run 5": {
+                        "path": "Water Run 5",
+                        "loop": false,
+                        "key": "5"
+                    },
+                    "Water Walk 1": {
+                        "path": "Water Walk 1",
+                        "loop": false,
+                        "key": "6"
+                    },
+                    "Water Walk 2": {
+                        "path": "Water Walk 2",
+                        "loop": false,
+                        "key": "7"
+                    },
+                    "Water Walk 3": {
+                        "path": "Water Walk 3",
+                        "loop": false,
+                        "key": "8"
+                    },
+                    "Water Walk 4": {
+                        "path": "Water Walk 4",
+                        "loop": false,
+                        "key": "9"
+                    },
+                    "Water Walk 5": {
+                        "path": "Water Walk 5",
+                        "loop": false,
+                        "key": "0"
+                    }
+                },
+                "page_3": {
+                    "Wood Chain Jump": {
+                        "path": "Wood Chain Jump",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Wood Chain Land": {
+                        "path": "Wood Chain Land",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Wood Chain Run 1": {
+                        "path": "Wood Chain Run 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Wood Chain Run 2": {
+                        "path": "Wood Chain Run 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Wood Chain Run 3": {
+                        "path": "Wood Chain Run 3",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Wood Chain Run 4": {
+                        "path": "Wood Chain Run 4",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Wood Chain Run 5": {
+                        "path": "Wood Chain Run 5",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Wood Chain Walk 1": {
+                        "path": "Wood Chain Walk 1",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Wood Chain Walk 2": {
+                        "path": "Wood Chain Walk 2",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Wood Chain Walk 3": {
+                        "path": "Wood Chain Walk 3",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Wood Chain Walk 4": {
+                        "path": "Wood Chain Walk 4",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Wood Chain Walk 5": {
+                        "path": "Wood Chain Walk 5",
+                        "loop": false,
+                        "key": "S"
+                    },
+                    "Wood Jump": {
+                        "path": "Wood Jump",
+                        "loop": false,
+                        "key": "D"
+                    },
+                    "Wood Land": {
+                        "path": "Wood Land",
+                        "loop": false,
+                        "key": "F"
+                    },
+                    "Wood Run 1": {
+                        "path": "Wood Run 1",
+                        "loop": false,
+                        "key": "G"
+                    },
+                    "Wood Run 2": {
+                        "path": "Wood Run 2",
+                        "loop": false,
+                        "key": "H"
+                    },
+                    "Wood Run 3": {
+                        "path": "Wood Run 3",
+                        "loop": false,
+                        "key": "J"
+                    },
+                    "Wood Run 4": {
+                        "path": "Wood Run 4",
+                        "loop": false,
+                        "key": "K"
+                    },
+                    "Wood Run 5": {
+                        "path": "Wood Run 5",
+                        "loop": false,
+                        "key": "L"
+                    },
+                    "Wood Walk 1": {
+                        "path": "Wood Walk 1",
+                        "loop": false,
+                        "key": "Z"
+                    },
+                    "Wood Walk 2": {
+                        "path": "Wood Walk 2",
+                        "loop": false,
+                        "key": "X"
+                    },
+                    "Wood Walk 3": {
+                        "path": "Wood Walk 3",
+                        "loop": false,
+                        "key": "C"
+                    },
+                    "Wood Walk 4": {
+                        "path": "Wood Walk 4",
+                        "loop": false,
+                        "key": "V"
+                    },
+                    "Wood Walk 5": {
+                        "path": "Wood Walk 5",
+                        "loop": false,
+                        "key": "B"
+                    }
+                }
+            }
+        },
+        "Labor": {
+            "pages": {
+                "page_1": {
+                    "chop 1": {
+                        "path": "chop 1",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "chop 2": {
+                        "path": "chop 2",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "chop 3": {
+                        "path": "chop 3",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "chop 4": {
+                        "path": "chop 4",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "mine 1": {
+                        "path": "mine 1",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "mine 2": {
+                        "path": "mine 2",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "mine 3": {
+                        "path": "mine 3",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "mine 4": {
+                        "path": "mine 4",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "mine 5": {
+                        "path": "mine 5",
+                        "loop": false,
+                        "key": "O"
+                    }
+                }
+            }
+        },
+        "Spells": {
+            "pages": {
+                "page_1": {
+                    "Fireball 1": {
+                        "path": "Fireball 1",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Fireball 2": {
+                        "path": "Fireball 2",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Fireball 3": {
+                        "path": "Fireball 3",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Firebuff 1": {
+                        "path": "Firebuff 1",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Firebuff 2": {
+                        "path": "Firebuff 2",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Firespray 1": {
+                        "path": "Firespray 1",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Firespray 2": {
+                        "path": "Firespray 2",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Ice Barrage 1": {
+                        "path": "Ice Barrage 1",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Ice Barrage 2": {
+                        "path": "Ice Barrage 2",
+                        "loop": false,
+                        "key": "O"
+                    },
+                    "Ice Freeze 1": {
+                        "path": "Ice Freeze 1",
+                        "loop": false,
+                        "key": "P"
+                    },
+                    "Ice Freeze 2": {
+                        "path": "Ice Freeze 2",
+                        "loop": false,
+                        "key": "A"
+                    },
+                    "Ice Throw 1": {
+                        "path": "Ice Throw 1",
+                        "loop": false,
+                        "key": "S"
+                    },
+                    "Ice Throw 2": {
+                        "path": "Ice Throw 2",
+                        "loop": false,
+                        "key": "D"
+                    },
+                    "Ice Wall 1": {
+                        "path": "Ice Wall 1",
+                        "loop": false,
+                        "key": "F"
+                    },
+                    "Ice Wall 2": {
+                        "path": "Ice Wall 2",
+                        "loop": false,
+                        "key": "G"
+                    },
+                    "Rock Meteor Swarm 1": {
+                        "path": "Rock Meteor Swarm 1",
+                        "loop": false,
+                        "key": "H"
+                    },
+                    "Rock Meteor Swarm 2": {
+                        "path": "Rock Meteor Swarm 2",
+                        "loop": false,
+                        "key": "J"
+                    },
+                    "Rock Meteor Throw 1": {
+                        "path": "Rock Meteor Throw 1",
+                        "loop": false,
+                        "key": "K"
+                    },
+                    "Rock Meteor Throw 2": {
+                        "path": "Rock Meteor Throw 2",
+                        "loop": false,
+                        "key": "L"
+                    },
+                    "Rock Wall 1": {
+                        "path": "Rock Wall 1",
+                        "loop": false,
+                        "key": "Z"
+                    },
+                    "Rock Wall 2": {
+                        "path": "Rock Wall 2",
+                        "loop": false,
+                        "key": "X"
+                    },
+                    "Spell Impact 1": {
+                        "path": "Spell Impact 1",
+                        "loop": false,
+                        "key": "C"
+                    },
+                    "Spell Impact 2": {
+                        "path": "Spell Impact 2",
+                        "loop": false,
+                        "key": "V"
+                    },
+                    "Spell Impact 3": {
+                        "path": "Spell Impact 3",
+                        "loop": false,
+                        "key": "B"
+                    },
+                    "Waterspray 1": {
+                        "path": "Waterspray 1",
+                        "loop": false,
+                        "key": "N"
+                    },
+                    "Waterspray 2": {
+                        "path": "Waterspray 2",
+                        "loop": false,
+                        "key": "M"
+                    },
+                    "Wave Attack 1": {
+                        "path": "Wave Attack 1",
+                        "loop": false,
+                        "key": "1"
+                    },
+                    "Wave Attack 2": {
+                        "path": "Wave Attack 2",
+                        "loop": false,
+                        "key": "2"
+                    }
+                }
+            }
+        },
+        "Torch": {
+            "pages": {
+                "page_1": {
+                    "Light Torch 1": {
+                        "path": "Light Torch 1",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Light Torch 2": {
+                        "path": "Light Torch 2",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Light Torch with Starting Loop 1": {
+                        "path": "Light Torch with Starting Loop 1",
+                        "loop": false,
+                        "key": "E"
+                    },
+                    "Light Torch with Starting Loop 2": {
+                        "path": "Light Torch with Starting Loop 2",
+                        "loop": false,
+                        "key": "R"
+                    },
+                    "Torch Attack Strike 1": {
+                        "path": "Torch Attack Strike 1",
+                        "loop": false,
+                        "key": "T"
+                    },
+                    "Torch Attack Strike 2": {
+                        "path": "Torch Attack Strike 2",
+                        "loop": false,
+                        "key": "Y"
+                    },
+                    "Torch Impact 1": {
+                        "path": "Torch Impact 1",
+                        "loop": false,
+                        "key": "U"
+                    },
+                    "Torch Impact 2": {
+                        "path": "Torch Impact 2",
+                        "loop": false,
+                        "key": "I"
+                    },
+                    "Torch Loop": {
+                        "path": "Torch Loop",
+                        "loop": false,
+                        "key": "O"
+                    }
+                }
+            }
+        },
+        "Water": {
+            "pages": {
+                "page_1": {
+                    "River": {
+                        "path": "River",
+                        "loop": false,
+                        "key": "Q"
+                    },
+                    "Stream": {
+                        "path": "Stream",
+                        "loop": false,
+                        "key": "W"
+                    },
+                    "Waterfall": {
+                        "path": "Waterfall",
+                        "loop": false,
+                        "key": "E"
+                    }
+                }
+            }
+        }
+    },
+    "ambience": {
+        "Beach Rain": {
+            "path": "Beach\\Beach Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F1"
+        },
+        "Beach Storm": {
+            "path": "Beach\\Beach Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F2"
+        },
+        "Beach": {
+            "path": "Beach\\Beach",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F3"
+        },
+        "Cave Rain": {
+            "path": "Cave\\Cave Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F4"
+        },
+        "Cave Storm": {
+            "path": "Cave\\Cave Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F5"
+        },
+        "Cave": {
+            "path": "Cave\\Cave",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F6"
+        },
+        "Forest Day Rain": {
+            "path": "Forest Day\\Forest Day Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F7"
+        },
+        "Forest Day Storm": {
+            "path": "Forest Day\\Forest Day Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F8"
+        },
+        "Forest Day": {
+            "path": "Forest Day\\Forest Day",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F9"
+        },
+        "Forest Night Rain": {
+            "path": "Forest Night\\Forest Night Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F10"
+        },
+        "Forest Night Storm": {
+            "path": "Forest Night\\Forest Night Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F11"
+        },
+        "Forest Night": {
+            "path": "Forest Night\\Forest Night",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+F12"
+        },
+        "Inside Day Rain": {
+            "path": "Interior Day\\Inside Day Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F1"
+        },
+        "Inside Day Storm": {
+            "path": "Interior Day\\Inside Day Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F2"
+        },
+        "Inside Day": {
+            "path": "Interior Day\\Inside Day",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F3"
+        },
+        "Inside Night Rain": {
+            "path": "Interior Night\\Inside Night Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F4"
+        },
+        "Inside Night Storm": {
+            "path": "Interior Night\\Inside Night Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F5"
+        },
+        "Inside Night": {
+            "path": "Interior Night\\Inside Night",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F6"
+        },
+        "Blacksmith's Shop 1": {
+            "path": "Music\\Blacksmith's Shop 1",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F7"
+        },
+        "Blacksmith's Shop 2": {
+            "path": "Music\\Blacksmith's Shop 2",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F8"
+        },
+        "Blacksmith's Shop 3": {
+            "path": "Music\\Blacksmith's Shop 3",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F9"
+        },
+        "Docks 1": {
+            "path": "Music\\Docks 1",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F10"
+        },
+        "Docks 2": {
+            "path": "Music\\Docks 2",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F11"
+        },
+        "Docks 3": {
+            "path": "Music\\Docks 3",
+            "loop": true,
+            "keybind": "Ctrl+Alt+F12"
+        },
+        "Gates 1": {
+            "path": "Music\\Gates 1",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F1"
+        },
+        "Gates 2": {
+            "path": "Music\\Gates 2",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F2"
+        },
+        "Gates 3": {
+            "path": "Music\\Gates 3",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F3"
+        },
+        "Holy Temple 1": {
+            "path": "Music\\Holy Temple 1",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F4"
+        },
+        "Holy Temple 2": {
+            "path": "Music\\Holy Temple 2",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F5"
+        },
+        "Holy Temple 3": {
+            "path": "Music\\Holy Temple 3",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F6"
+        },
+        "Lower Quarter 1": {
+            "path": "Music\\Lower Quarter 1",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F7"
+        },
+        "Lower Quarter 2": {
+            "path": "Music\\Lower Quarter 2",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F8"
+        },
+        "Lower Quarter 3": {
+            "path": "Music\\Lower Quarter 3",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F9"
+        },
+        "Outer Fields 1": {
+            "path": "Music\\Outer Fields 1",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F10"
+        },
+        "Outer Fields 2": {
+            "path": "Music\\Outer Fields 2",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F11"
+        },
+        "Outer Fields 3": {
+            "path": "Music\\Outer Fields 3",
+            "loop": true,
+            "keybind": "Ctrl+Shift+F12"
+        },
+        "Spellsingers Guildhall 1": {
+            "path": "Music\\Spellsingers Guildhall 1",
+            "loop": true,
+            "keybind": "Alt+Shift+F1"
+        },
+        "Spellsingers Guildhall 2": {
+            "path": "Music\\Spellsingers Guildhall 2",
+            "loop": true,
+            "keybind": "Alt+Shift+F2"
+        },
+        "Spellsingers Guildhall 3": {
+            "path": "Music\\Spellsingers Guildhall 3",
+            "loop": true,
+            "keybind": "Alt+Shift+F3"
+        },
+        "Throne Hall 1": {
+            "path": "Music\\Throne Hall 1",
+            "loop": true,
+            "keybind": "Alt+Shift+F4"
+        },
+        "Throne Hall 2": {
+            "path": "Music\\Throne Hall 2",
+            "loop": true,
+            "keybind": "Alt+Shift+F5"
+        },
+        "Throne Hall 3": {
+            "path": "Music\\Throne Hall 3",
+            "loop": true,
+            "keybind": "Alt+Shift+F6"
+        },
+        "Upper Quarter 1": {
+            "path": "Music\\Upper Quarter 1",
+            "loop": true,
+            "keybind": "Alt+Shift+F7"
+        },
+        "Upper Quarter 2": {
+            "path": "Music\\Upper Quarter 2",
+            "loop": true,
+            "keybind": "Alt+Shift+F8"
+        },
+        "Upper Quarter 3": {
+            "path": "Music\\Upper Quarter 3",
+            "loop": true,
+            "keybind": "Alt+Shift+F9"
+        },
+        "Warlords Guildhall 1": {
+            "path": "Music\\Warlords Guildhall 1",
+            "loop": true,
+            "keybind": "Alt+Shift+F10"
+        },
+        "Warlords Guildhall 2": {
+            "path": "Music\\Warlords Guildhall 2",
+            "loop": true,
+            "keybind": "Alt+Shift+F11"
+        },
+        "Warlords Guildhall 3": {
+            "path": "Music\\Warlords Guildhall 3",
+            "loop": true,
+            "keybind": "Alt+Shift+F12"
+        },
+        "Sea Rain": {
+            "path": "Sea\\Sea Rain",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+Q"
+        },
+        "Sea Storm": {
+            "path": "Sea\\Sea Storm",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+W"
+        },
+        "Sea": {
+            "path": "Sea\\Sea",
+            "loop": true,
+            "keybind": "Ctrl+Alt+Shift+E"
+        }
+    }
+}
